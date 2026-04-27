@@ -2,7 +2,7 @@ import tkinter as tk
 from tkinter import messagebox
 from datetime import datetime
 
-COSTO_MINUTO = 0.65
+COSTO_MINUTO = 1000
 
 def calcular_y_guardar():
     compania = entry_compania.get()
@@ -51,7 +51,7 @@ ventana.geometry("400x350")
 # Instrucciones
 tk.Label(
     ventana,
-    text="Formulario de Recarga de Crédito\nCosto por minuto: $0.65",
+    text="Formulario de Recarga de Crédito\nCosto por minuto: $100",
     font=("Arial", 11),
     fg="blue"
 ).pack(pady=10)
